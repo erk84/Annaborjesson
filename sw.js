@@ -1,9 +1,9 @@
 // Offline-läget i den publicerade kopian. publicera_statisk.py fyller i listorna och skriver filen som sw.js.
 // Appen, datan och biblioteken sparas i webbläsaren (fortfarande krypterade). Bilder sparas inte: utan nät visas en platshållare.
 const FILER = {
-"index.html?v=202612311723": "",
-"app.enc?v=202612311723": "f630f48da530154f23c09260fd55c379531f35778f835d46cddf5fe0e8dc1046",
-"data/000.enc?h=1243faa0f242": "1243faa0f242036e695e93090946a8a319880b60d0ddee3d6651762cf70cb522",
+"index.html?v=202612312101": "",
+"app.enc?v=202612312101": "8123a5d566199dc8e23e4764fb5695fe438732b3b33f5c8ece7fb5f69dcbdd10",
+"data/000.enc?h=00baef492290": "00baef492290231e0dee00435172c5faf43988d9cd6333ca8d6e6167f9134919",
 "data/001.enc?h=8e54656b0c97": "8e54656b0c972ee97f765f884f09d567fbf7f13e68a222484147e0ac630d24d2",
 "data/002.enc?h=0b3c8c38acd4": "0b3c8c38acd4d5431379019c8fd72502f59534de9c7bdc3fb8ce8f2eed286f4d",
 "data/003.enc?h=b015098ee8da": "b015098ee8da502134221e8db1966274b11ac1f93128dfe9c443df87aadad2c2",
@@ -12,7 +12,7 @@ const FILER = {
 "data/006.enc?h=5526f4ba9816": "5526f4ba9816dc1f36e85da3701b8c108ab2437243af13e29c5fc967aa0827ae",
 "data/007.enc?h=13fc0538cdd9": "13fc0538cdd98724ecf69992c2027418703510d9cc316faeebe75169b6e4b698",
 "data/008.enc?h=8877d8ecb25b": "8877d8ecb25bcf0a6fdae0722c473c5e20ddc399293511f3d78dbac2d1286f9f",
-"data/009.enc?h=16e744b74fa2": "16e744b74fa2ba2b06bd702d89c69546d448f5cc7fb9435277a8eac466b63d8d",
+"data/009.enc?h=115be519e1eb": "115be519e1ebb385ed2beab7fe225102079873a483783cc013cd180a80407ecf",
 "data/010.enc?h=b21e730ab4c9": "b21e730ab4c9b8c942354f7652fd46018026e66df8a927d549c1c1cb921d14aa",
 "data/011.enc?h=ed9ca9a8157b": "ed9ca9a8157b05333f2ba06b052fe0a02b61e653d5217020601833837095044d",
 "data/012.enc?h=3df7c98e3163": "3df7c98e3163c0073305ff7f8a6ec4ca8a0d282946355969642006f94142928f",
